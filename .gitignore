@@ -1,0 +1,41 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+**/TestResults/
+coverage/
+
+# Local caches and dependency directories.
+.cache/
+**/.cache/
+**/__pycache__/
+*.py[cod]
+**/node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files and generated build intermediates.
+/build/
+/out/
+/artifacts/
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Published application bundles and generated walkthrough recordings.
+/dist/
+/QuickWhiteboard-linux-x64/
+/QuickWhiteboard-linux-x64.tar.gz
+/QuickWhiteboard-*.mp4
+/QuickWhiteboard-*.webm
+
+# Keep historical source, but leave compiled Windows artifacts out of Git.
+/legacy/**/*.exe
