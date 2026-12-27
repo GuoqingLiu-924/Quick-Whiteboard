@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QuickWhiteboard</RootNamespace>
+    <AssemblyName>QuickWhiteboard</AssemblyName>
+    <ApplicationIcon>Assets/quick-whiteboard.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Desktop" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <Compile Remove="legacy/**/*.cs" />
+    <Compile Remove="tests/**/*.cs" />
+    <InternalsVisibleTo Include="QuickWhiteboard.Tests" />
+    <None Update="Assets/quick-whiteboard.png"
+          CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
